@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pop a Luck 🍀</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Game Container -->
+    <div class="game-container">
+
+        <!-- Game Title -->
+        <h1>🍀 Pop a Luck</h1>
+
+        <p class="game-description">
+            Pop the Lucky balls and earn points!
+        </p>
+
+
+        <!-- Score and Timer Section -->
+        <div class="game-info">
+
+            <!-- Score Display -->
+            <div class="score-container">
+                <h2>Score</h2>
+                <p id="score">0</p>
+            </div>
+
+            <!-- Countdown Timer -->
+            <div class="timer-container">
+                <h2>Time Left</h2>
+                <p id="timer">30</p>
+            </div>
+
+        </div>
+
+
+        <!-- Start / Restart Button -->
+        <button id="start-button">
+            Start Game
+        </button>
+
+
+        <!-- Game Board: 6 Circular Holes -->
+        <div class="game-board">
+
+            <!-- Hole 1 -->
+            <div class="hole" id="hole-1">
+                <img
+                    src="Images/Lucky%20Ball.png"
+                    alt="Lucky Ball"
+                    class="lucky-ball"
+                >
+            </div>
+
+            <!-- Hole 2 -->
+            <div class="hole" id="hole-2">
+                <img
+                    src="Images/Lucky%20Ball.png"
+                    alt="Lucky Ball"
+                    class="lucky-ball"
+                >
+            </div>
+
+            <!-- Hole 3 -->
+            <div class="hole" id="hole-3">
+                <img
+                   src="Images/Lucky%20Ball.png"
+                    alt="Lucky Ball"
+                    class="lucky-ball"
+                >
+            </div>
+
+            <!-- Hole 4 -->
+            <div class="hole" id="hole-4">
+                <img
+                    src="Images/Lucky%20Ball.png"
+                    alt="Lucky Ball"
+                    class="lucky-ball"
+                >
+            </div>
+
+            <!-- Hole 5 -->
+            <div class="hole" id="hole-5">
+                <img
+                    src="Images/Lucky%20Ball.png"
+                    alt="Lucky Ball"
+                    class="lucky-ball"
+                >
+            </div>
+
+            <!-- Hole 6 -->
+            <div class="hole" id="hole-6">
+                <img
+                    src="Images/Lucky%20Ball.png"
+                    alt="Lucky Ball"
+                    class="lucky-ball"
+                >
+            </div>
+
+        </div>
+
+
+        <!-- Final Score and Game Over Message -->
+        <div id="game-message">
+            <!-- JavaScript will display the final score here -->
+        </div>
+
+    </div>
+
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
