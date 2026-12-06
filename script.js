@@ -265,10 +265,10 @@ startButton.addEventListener("click", startGame);
 // ==========================================
 
 // Game start sound
-const startSound = new Audio("sounds/game-start.mp3");
+const startSound = new Audio("game-start.mp3");
 
 // Lucky ball popping sound
-const popSound = new Audio("sounds/pop.mp3");
+const popSound = new Audio("pop.mp3");
 
 // Set sound volumes
 startSound.volume = 0.5;
